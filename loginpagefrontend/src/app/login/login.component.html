@@ -1,0 +1,43 @@
+<div class="body">
+<header>
+  <h2 class="logo" style="color: white;">Stroke Classification</h2>
+  <nav class="navigation">
+      <a class="atag" href="#">Home</a>
+      <a class="atag" href="#">About</a>
+      <a class="atag" href="#">Service</a>
+      <a class="atag" href="#">Contact</a>
+      <a href="/"><button class="btnLogin">Login</button></a>
+  </nav>
+</header>
+<div class="greeting" style="color:#fff;">
+  <h1>Hello Doctor!</h1>
+</div>
+<div class="container">
+    <div class="row">
+        
+    </div>
+      <div class="row">
+        <div class="col-sm-7 justify-content-center my-auto min-h-100vh"></div>
+        <div class="col-sm-5 wrapper justify-content-center my-auto">
+           
+            <h2 class="text-center">Login</h2>
+              <form>
+                  <div class="form-group">
+                    <label for="exampleInputEmail1">Email address</label>
+                    <input type="text" [(ngModel)]="email" [ngModelOptions]="{standalone: true}" class="form-control" id="stname" placeholder="Enter Email"/>
+                  </div>
+                  <div class="form-group">
+                    <label for="exampleInputPassword1">Password</label>
+                    <input type="password" [(ngModel)]="password" [ngModelOptions]="{standalone: true}" class="form-control" id="stname" placeholder="Enter Password"/>
+                  </div>
+                <br>
+                  <div class="form-group">
+                    <button type="submit" class="btn btn-primary my-2" (click)="login()">Login</button>
+                    <button routerLink="/register" class="btn btn-primary">Register</button>
+                  </div>
+                  
+                </form>
+           </div>
+      </div>
+  </div>
+</div>

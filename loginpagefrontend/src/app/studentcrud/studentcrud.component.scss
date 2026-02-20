@@ -1,0 +1,41 @@
+.container{
+    border-radius: 20px;
+    max-width: 1320px;
+    background-color: rgb(0, 0, 0);
+    padding: 50px;
+}
+.form-group{
+    color: rgb(0, 0, 0);
+    border: none;
+}
+.form-group:focus{
+    background-color: transparent;
+    color: rgb(255, 255, 255);
+}
+.form-control{
+    background-color: black;
+    border: none;
+    color: white;
+}
+.form-control:focus{
+    background-color: black;
+    border: none;
+    color: white;
+}
+::placeholder { /* Chrome, Firefox, Opera, Safari 10.1+ */
+    color: gray;
+    opacity: 1; /* Firefox */
+  }
+// .c1{
+//     display:flex;
+//         justify-content: center;
+// }
+// .st1{
+//     display: block;
+//     justify-content:center;
+//     align-items: center;
+//     min-height:100vh;
+//     background: url('brain2.jpg') no-repeat;
+//     background-size: cover;
+//     background-position: center;
+// }

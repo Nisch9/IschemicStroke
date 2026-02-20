@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>File Upload</title>
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/5.15.3/css/all.min.css"/>
+        <script src="./script.js"></script>
+    </head>
+    <header class="nav1">
+        <h2 class="logo" style="color: #fff;">Stroke Classification</h2>
+        <nav class="navigation" >
+          <a class="atag" style="color: #fff;"href="#">Home</a>
+          <a class="atag" style="color: #fff;"href="">About</a>
+          <a class="atag" style="color: #fff;"href="../studentcrud">Patients</a>
+          <a class="atag" style="color: #fff;"href="../home">Upload & Predict</a>
+          <a href="/"><button class="btnLogin" >Logout</button></a>
+      </nav>
+    </header>
+    
+    <body>
+<div class="wrapper">
+    <header>Upload your file</header>
+    <h5 style="color: #81faf8; text-align: center; margin: 5vh 0 5vh 0;">Accepts only .tiff images</h5>
+    <br>
+    <input type="file" id="actual-btn"  (change)="onFileSelected($event)"  style="color: #fff;" required accepts="tiff"/>
+    <!-- <label for="actual-btn">Choose File</label> -->
+    <!-- <span id="file-chosen">No file chosen</span> -->
+    <button type="button" class="btn btn-success" style="margin-bottom:10px;" (click)="showText()">Predict</button>
+     <!-- <section class="predicted-area" style="color: #fff; text-align: center;">Result</section> -->
+      <h4 *ngIf="isValid" class="CE" style="color: #fff; text-align: center; margin-top: 5vh;">CE</h4>
+     <h4 *ngIf="isValid" class="LAA" style="color: #fff; text-align: center; ">LAA</h4>
+</div>
+<script>
+    alert("hi");
+const predict = document.querySelector(".btn btn-success"),
+      predictionArea = document.querySelector(".predicted-area");
+predict.addEventListener("click",() => {
+    let predictHtml = `<h1>CE</h1>`;
+    predictionArea.innerHTML = predictHtml;
+})
+
+</script>
+</body>
+</html>

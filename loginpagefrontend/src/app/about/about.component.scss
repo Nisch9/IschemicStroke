@@ -1,0 +1,32 @@
+.nav1{
+    // position:fixed;
+    background-color: #000000;
+    top: 0;
+    left: 0;
+    width: 100%;
+    padding:20px 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    z-index: 99;
+}
+body{
+    display: flex;
+    // justify-content:center;
+    // align-items: center;
+    min-height:100vh;
+    // background: url('graph.jpg') no-repeat;
+    background-color: #040303;
+    background-size: cover;
+    background-position: center;
+}
+.container{
+    padding: 0;
+    color: #fff;
+}
+p{
+    padding: 30px;
+    text-align: center;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+    font-size: larger;
+}

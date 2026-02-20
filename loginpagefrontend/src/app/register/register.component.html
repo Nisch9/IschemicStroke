@@ -1,0 +1,48 @@
+<div class="body">
+<header>
+    <h2 class="logo" style="color: white;">Stroke Classification</h2>
+    <nav class="navigation">
+      <a class="atag" href="#">Home</a>
+      <a class="atag" href="#">About</a>
+      <a class="atag" href="#">Service</a>
+      <a class="atag" href="#">Contact</a>
+      <a href="/"><button class="btnLogin">Login</button></a>
+  </nav>
+</header>
+<div class="container mt-4" >
+    <div class="row d-flex">
+        <div class="col-sm-7 justify-content-center my-auto min-h-100vh"></div>
+        <div class="col-sm-5 wrapper justify-content-center my-auto">
+
+    <div class="card1">
+            <h4 class="text-center">Doctor Registation</h4>
+    
+    <form>
+        <div class="form-group">
+          <label>First name</label>
+          <input type="text" [(ngModel)]="firstname" [ngModelOptions]="{standalone: true}" class="form-control" id="stname" placeholder="Enter Name">
+        </div>
+ 
+        <div class="form-group">
+            <label>Last name</label>
+            <input type="text" [(ngModel)]="lastname" [ngModelOptions]="{standalone: true}" class="form-control" id="stname" placeholder="Enter Name">
+          </div>
+    
+        <div class="form-group">
+          <label>email</label>
+          <input type="email" [(ngModel)]="email" [ngModelOptions]="{standalone: true}" class="form-control" id="course" placeholder="Enter Name">
+        </div>
+ 
+        <div class="form-group">
+            <label>password</label>
+            <input type="password" [(ngModel)]="password" [ngModelOptions]="{standalone: true}" class="form-control" id="fee" placeholder="Enter Password">
+          </div>
+          <!-- <label><input type="checkbox" required>   I agree to the <a href="">terms & conditions</a> </label> -->
+        <button type="submit" class="btn btn-primary my-2" (click)="save()" >Save</button>
+        <button class="btn btn-primary" (click)="redirect()">Login</button>
+      
+      </form>
+    </div>
+</div>
+</div>
+</div>
